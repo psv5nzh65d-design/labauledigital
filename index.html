@@ -1,53 +1,195 @@
+
+
 <!DOCTYPE html>
+
 <html lang="fr">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>L'Océan Bleu | La Baule Digital</title>
+
 <style>
+
 *{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
 body{margin:0;background:#101010;color:#f5f0e5;font-family:Georgia,serif}
-header,footer{text-align:center;padding:40px 20px;background:#191919;border:1px solid #d4af37}
+
+header,footer{text-align:center;padding:40px 20px}
+
 h1{color:#d4af37;font-size:42px}
+
 main{max-width:700px;margin:auto;padding:20px}
-section{background:#191919;border:1px solid #54472a;border-radius:12px;padding:24px;margin-bottom:20px}
-h2{color:#d4af37;text-align:center;letter-spacing:3px;font-weight:normal}
-.plat{display:flex;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid #333}
+
+section{background:#191919;border:1px solid #54472b;border-radius:12px;padding:22px;margin-bottom:20px}
+
+h2{color:#d4af37;text-align:center;letter-spacing:2px}
+
+.plat{display:flex;justify-content:space-between;gap:15px;padding:14px 0;border-bottom:1px solid #333}
+
 .prix{color:#e5c76b;white-space:nowrap}
+
 .gold{color:#d4af37;letter-spacing:3px}
-a{display:inline-block;color:#d4af37;border:1px solid #d4af37;padding:14px 24px;border-radius:8px;text-decoration:none}
+
+a{display:inline-block;color:#d4af37;border:1px solid #d4af37;padding:13px 18px;border-radius:8px;text-decoration:none;margin:5px}
+
+nav{text-align:center;padding:10px}
+
+small{color:#bcb5a7}
+
 </style>
+
 </head>
+
 <body>
+
 <header>
+
 <p class="gold">MENU SIGNATURE</p>
+
 <h1>L'Océan Bleu</h1>
+
 <p>Une expérience gourmande</p>
+
 <small>Restaurant fictif · La Baule</small>
+
 </header>
-<main>
+
+<nav>
+
+<a href="#carte">Carte des plats</a>
+
+<a href="#boissons">Carte des boissons</a>
+
+</nav>
+
+<main id="carte">
+
 <section>
+
 <h2>ENTRÉES</h2>
+
 <div class="plat">Burrata et tomates<span class="prix">9,90 €</span></div>
+
 <div class="plat">Salade de crevettes<span class="prix">12,90 €</span></div>
+
 </section>
+
 <section>
+
 <h2>PLATS</h2>
+
 <div class="plat">Filet de bar<span class="prix">22,90 €</span></div>
+
 <div class="plat">Burger maison<span class="prix">17,90 €</span></div>
+
 </section>
+
 <section>
+
 <h2>DESSERTS</h2>
+
 <div class="plat">Fondant au chocolat<span class="prix">7,90 €</span></div>
+
 <div class="plat">Tiramisu maison<span class="prix">6,90 €</span></div>
+
 </section>
+
+<section id="boissons">
+
+<h2>CARTE DES BOISSONS</h2>
+
+<h3 class="gold">APÉRITIFS</h3>
+
+<div class="plat">Kir 12 cl<span class="prix">6 €</span></div>
+
+<div class="plat">Spritz 20 cl<span class="prix">9 €</span></div>
+
+<div class="plat">Pastis 2 cl<span class="prix">4 €</span></div>
+
+<h3 class="gold">COCKTAILS</h3>
+
+<div class="plat">Mojito 25 cl<span class="prix">10 €</span></div>
+
+<div class="plat">Piña Colada 25 cl<span class="prix">11 €</span></div>
+
+<div class="plat">Virgin Mojito 25 cl<span class="prix">7 €</span></div>
+
+<h3 class="gold">VINS</h3>
+
+<div class="plat">Vin blanc 12 cl<span class="prix">6 €</span></div>
+
+<div class="plat">Vin rouge 12 cl<span class="prix">7 €</span></div>
+
+<div class="plat">Vin rosé 12 cl<span class="prix">6 €</span></div>
+
+<div class="plat">Champagne 12 cl<span class="prix">12 €</span></div>
+
+<h3 class="gold">BIÈRES</h3>
+
+<div class="plat">Pression 25 cl<span class="prix">4 €</span></div>
+
+<div class="plat">Pression 50 cl<span class="prix">7 €</span></div>
+
+<h3 class="gold">SANS ALCOOL</h3>
+
+<div class="plat">Coca-Cola 33 cl<span class="prix">4 €</span></div>
+
+<div class="plat">Jus de fruits 25 cl<span class="prix">4 €</span></div>
+
+<div class="plat">Limonade 25 cl<span class="prix">4 €</span></div>
+
+<div class="plat">Eau minérale 50 cl<span class="prix">3 €</span></div>
+
+<div class="plat">Eau pétillante 50 cl<span class="prix">4 €</span></div>
+
+<h3 class="gold">BOISSONS CHAUDES</h3>
+
+<div class="plat">Expresso<span class="prix">2,50 €</span></div>
+
+<div class="plat">Double expresso<span class="prix">4 €</span></div>
+
+<div class="plat">Cappuccino<span class="prix">4 €</span></div>
+
+<div class="plat">Thé et infusion<span class="prix">3,50 €</span></div>
+
+<h3 class="gold">DIGESTIFS</h3>
+
+<div class="plat">Cognac 4 cl<span class="prix">9 €</span></div>
+
+<div class="plat">Rhum 4 cl<span class="prix">8 €</span></div>
+
+<p><small>L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</small></p>
+
+</section>
+
+<nav>
+
+<a href="#carte">Retour aux plats</a>
+
+</nav>
+
 </main>
+
 <footer>
+
 <h3 class="gold">LA BAULE DIGITAL</h3>
+
 <p>L'élégance à portée de scan.</p>
+
 <p>Édition Premium</p>
+
 <p>Menu de démonstration · Prix fictifs</p>
+
 <a href="accueil.html">Retour à l'accueil</a>
+
 </footer>
+
 </body>
+
 </html>
